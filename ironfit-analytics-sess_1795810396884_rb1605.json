@@ -1,0 +1,356 @@
+[
+  {
+    "sessao": "sess_1795810129434_3gt9w5",
+    "tipo": "page_view",
+    "timestamp": 1795810129440,
+    "url": "file:///C:/Users/LabInfo/Downloads/index%20(5).html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Academia em São Paulo | IronFit — Musculação, Aulas e Personal"
+    }
+  },
+  {
+    "sessao": "sess_1795810224077_m3d2c5",
+    "tipo": "page_view",
+    "timestamp": 1795810224078,
+    "url": "file:///C:/Users/LabInfo/Desktop/index%20(5).html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Academia em São Paulo | IronFit — Musculação, Aulas e Personal"
+    }
+  },
+  {
+    "sessao": "sess_1795810324742_8letfk",
+    "tipo": "page_view",
+    "timestamp": 1795810324749,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Academia em São Paulo | IronFit — Musculação, Aulas e Personal"
+    }
+  },
+  {
+    "sessao": "sess_1795810129434_3gt9w5",
+    "tipo": "exit",
+    "timestamp": 1795810377649,
+    "url": "file:///C:/Users/LabInfo/Downloads/index%20(5).html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "duracao_total_s": 248,
+      "scroll_max": 0,
+      "tempo_por_secao": {
+        "hero": 248
+      },
+      "form_iniciado": false,
+      "form_enviado": false
+    }
+  },
+  {
+    "sessao": "sess_1795810224077_m3d2c5",
+    "tipo": "exit",
+    "timestamp": 1795810392809,
+    "url": "file:///C:/Users/LabInfo/Desktop/index%20(5).html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "duracao_total_s": 169,
+      "scroll_max": 0,
+      "tempo_por_secao": {
+        "hero": 169
+      },
+      "form_iniciado": false,
+      "form_enviado": false
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "page_view",
+    "timestamp": 1795810396885,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "titulo": "Academia em São Paulo | IronFit — Musculação, Aulas e Personal"
+    }
+  },
+  {
+    "sessao": "sess_1795810324742_8letfk",
+    "tipo": "exit",
+    "timestamp": 1795810398168,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "duracao_total_s": 73,
+      "scroll_max": 0,
+      "tempo_por_secao": {
+        "hero": 73
+      },
+      "form_iniciado": false,
+      "form_enviado": false
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "cta_click",
+    "timestamp": 1795810616216,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "track": "cta-header",
+      "texto": "Aula grátis",
+      "x": 1167,
+      "y": 33
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810616217,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 0,
+    "dados": {
+      "x": 1167,
+      "y": 33,
+      "scrollY": 0,
+      "seletor": "a.btn-cta-header"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "time_on_section",
+    "timestamp": 1795810616287,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 76,
+    "dados": {
+      "secao": "hero",
+      "duracao_s": 219
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "time_on_section",
+    "timestamp": 1795810616387,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 767,
+    "dados": {
+      "secao": "servicos",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "time_on_section",
+    "timestamp": 1795810616488,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 1506,
+    "dados": {
+      "secao": "conteudo",
+      "duracao_s": 0
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "scroll",
+    "timestamp": 1795810616837,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2066,
+    "dados": {
+      "profundidade": 75
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810633087,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2189,
+    "dados": {
+      "x": 493,
+      "y": 246,
+      "scrollY": 2189,
+      "seletor": "input#nome"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "form_start",
+    "timestamp": 1795810634296,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2189,
+    "dados": {}
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810634704,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2189,
+    "dados": {
+      "x": 551,
+      "y": 318,
+      "scrollY": 2189,
+      "seletor": "input#email"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810635576,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2189,
+    "dados": {
+      "x": 568,
+      "y": 421,
+      "scrollY": 2189,
+      "seletor": "input#telefone"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810647023,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2189,
+    "dados": {
+      "x": 499,
+      "y": 521,
+      "scrollY": 2189,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810648073,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2189,
+    "dados": {
+      "x": 424,
+      "y": 489,
+      "scrollY": 2189,
+      "seletor": "select#servico"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810649144,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2489,
+    "dados": {
+      "x": 494,
+      "y": 310,
+      "scrollY": 2489,
+      "seletor": "select#personaHint"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "persona_declared",
+    "timestamp": 1795810650720,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2489,
+    "dados": {
+      "persona": "praticante"
+    }
+  },
+  {
+    "sessao": "sess_1795810396884_rb1605",
+    "tipo": "click",
+    "timestamp": 1795810650720,
+    "url": "file:///C:/Users/LabInfo/Desktop/desafio%202/desafio2.html#contato",
+    "viewport": {
+      "w": 1366,
+      "h": 633
+    },
+    "scrollY": 2489,
+    "dados": {
+      "x": 424,
+      "y": 283,
+      "scrollY": 2489,
+      "seletor": "select#personaHint"
+    }
+  }
+]
